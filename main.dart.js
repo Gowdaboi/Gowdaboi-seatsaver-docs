@@ -51497,7 +51497,7 @@ break
 case 5:return A.o(null,r)
 case 1:return A.n(p.at(-1),r)}})
 return A.p($async$ra,r)},
-F(a){var s=this,r=null,q=A.dz(r,r,B.agv),p=t.p,o=A.b([A.dY(r,B.aj,!1,r,!0,B.v,r,A.e6(),s.d,r,r,r,r,r,2,B.V5,B.B,!0,r,!0,r,!1,r,B.al,r,r,r,r,r,r,r,r,3,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.as,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.K,r,B.aB,r,r,r,r),B.W],p),n=s.f
+F(a){var s=this,r=null,q=A.dz(r,r,B.agv),p=t.p,o=A.b([A.dY(r,B.aj,!1,r,!0,B.v,r,A.e6(),s.d,r,r,r,r,r,2,B.V6,B.B,!0,r,!0,r,!1,r,B.al,r,r,r,r,r,r,r,r,3,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.as,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.K,r,B.aB,r,r,r,r),B.W],p),n=s.f
 if(n!=null)B.b.L(o,A.b([A.H(n,r,r,r,r,r,B.R,r,r),B.P],p))
 o.push(A.k3(B.UT,B.aeH,s.e?r:new A.aHO(s),r))
 o.push(B.a5)
@@ -52145,7 +52145,7 @@ case 1:return A.n(p.at(-1),r)}})
 return A.p($async$yB,r)},
 F(a){var s=this,r=null,q=A.dz(r,r,B.afb),p=t.p,o=A.b([],p),n=s.r,m=s.w,l=s.d
 if(n===B.qf){n=!s.x
-n=A.b([A.b2e(!1,l,m,n,"WhatsApp number",new A.aIu(s),r),B.P,A.dY(r,B.aj,!1,r,!0,B.v,r,A.e6(),s.f,r,r,r,r,r,2,B.V1,B.B,!0,r,!0,n,!1,r,B.al,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.as,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.K,r,B.Gw,r,r,r,r),B.W,A.bd(A.b([B.ek,B.dq,A.bO(A.H("Your code and your round reminders come on WhatsApp.",r,r,r,r,A.v(a).ok.Q,r,r,r),1)],p),B.k,B.h,B.o,0,r),B.bZ],p)
+n=A.b([A.b2e(!1,l,m,n,"WhatsApp number",new A.aIu(s),r),B.P,A.dY(r,B.aj,!1,r,!0,B.v,r,A.e6(),s.f,r,r,r,r,r,2,B.V2,B.B,!0,r,!0,n,!1,r,B.al,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.as,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.K,r,B.Gw,r,r,r,r),B.W,A.bd(A.b([B.ek,B.dq,A.bO(A.H("Your code and your round reminders come on WhatsApp.",r,r,r,r,A.v(a).ok.Q,r,r,r),1)],p),B.k,B.h,B.o,0,r),B.bZ],p)
 m=s.y
 if(m!=null)B.b.L(n,A.b([A.H(m,r,r,r,r,A.da(r,r,A.v(a).ax.fy,r,r,r,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r),B.P],p))
 p=s.x
@@ -52263,10 +52263,10 @@ p=4
 k=$.az().b
 k===$&&A.a()
 s=7
-return A.j(k.aN("reassignment_offer_seats").bV("seats(tables(events(reassignment_response_minutes)))").b3("offer_id",a).tc(1).hQ(0),$async$EB)
+return A.j(k.aN("reassignment_offer_seats").bV("seats(tables(events(reassignment_response_seconds)))").b3("offer_id",a).tc(1).hQ(0),$async$EB)
 case 7:m=c
 k=t.f
-l=A.c1(k.a(k.a(k.a(J.b0(m,"seats")).h(0,"tables")).h(0,"events")).h(0,"reassignment_response_minutes"))
+l=A.c1(k.a(k.a(k.a(J.b0(m,"seats")).h(0,"tables")).h(0,"events")).h(0,"reassignment_response_seconds"))
 if(n.c!=null)n.t(new A.aIy(n,l))
 p=2
 s=6
@@ -52333,7 +52333,7 @@ if(s.a<0)s=B.Q
 return this.a.w=s},
 $S:0}
 A.aIy.prototype={
-$0(){return this.a.y=this.b*60},
+$0(){return this.a.y=this.b},
 $S:0}
 A.aIz.prototype={
 $0(){var s=this.a
@@ -53015,7 +53015,7 @@ $0(){return this.a.zu(this.b,"resolved")},
 $S:0}
 A.tW.prototype={
 T(){var s=$.a2()
-return new A.LU(new A.aN(null,t.am),new A.bP(B.ak,s),new A.bP(B.ak,s),new A.bP(B.ak,s),new A.bP(new A.bW("5",B.aD,B.a9),s),new A.bP(new A.bW("1",B.aD,B.a9),s))}}
+return new A.LU(new A.aN(null,t.am),new A.bP(B.ak,s),new A.bP(B.ak,s),new A.bP(B.ak,s),new A.bP(new A.bW("5",B.aD,B.a9),s),new A.bP(new A.bW("90",B.aD,B.a9),s))}}
 A.LU.prototype={
 l(){var s=this,r=s.e,q=r.M$=$.a2()
 r.J$=0
@@ -53063,7 +53063,7 @@ s=7
 return A.j(g.b.aN("caterers").bV("id").b3("auth_user_id",l).hQ(0),$async$yJ)
 case 7:j=b
 s=8
-return A.j(g.b.aN("events").f_(0,A.Z(["caterer_id",J.b0(j,"id"),"name",k,"venue_name",B.c.aY(m.f.a.a),"date",m.r.a.a,"service_type",m.y,"no_show_timeout_minutes",A.fh(m.w.a.a,null),"reassignment_response_minutes",A.fh(m.x.a.a,null)],t.N,t.z)),$async$yJ)
+return A.j(g.b.aN("events").f_(0,A.Z(["caterer_id",J.b0(j,"id"),"name",k,"venue_name",B.c.aY(m.f.a.a),"date",m.r.a.a,"service_type",m.y,"no_show_timeout_minutes",A.fh(m.w.a.a,null),"reassignment_response_seconds",A.fh(m.x.a.a,null)],t.N,t.z)),$async$yJ)
 case 8:if(m.c!=null){A.er("action:create_event",null)
 g=m.c
 g.toString
@@ -53093,7 +53093,7 @@ break
 case 6:case 1:return A.o(q,r)
 case 2:return A.n(o.at(-1),r)}})
 return A.p($async$yJ,r)},
-F(a){var s=this,r=null,q=A.dz(r,r,B.GH),p=t.p,o=A.b([A.j0(r,!1,s.e,B.V4,!1,r,r,r,1,!1,r,r,r,r,r,!1,r,r,B.K,r,new A.aJt()),B.P,A.j0(r,!1,s.f,B.V8,!1,r,r,r,1,!1,r,r,r,r,r,!1,r,r,B.K,r,new A.aJu()),B.P,A.j0(r,!1,s.r,B.V_,!1,r,r,r,1,!1,r,r,r,r,s.gaya(),!0,r,r,B.K,r,r),B.P,A.T1(B.Vm,s.y,!1,B.Zh,new A.aJv(s),t.N),B.P,A.bd(A.b([A.bO(A.j0(r,!1,s.w,B.Va,!1,r,r,B.bq,1,!1,r,r,r,r,r,!1,r,r,B.K,r,new A.aJw()),1),B.c8,A.bO(A.j0(r,!1,s.x,B.Ve,!1,r,r,B.bq,1,!1,r,r,r,r,r,!1,r,r,B.K,r,new A.aJx()),1)],p),B.k,B.h,B.o,0,r),B.bZ],p),n=s.Q
+F(a){var s=this,r=null,q=A.dz(r,r,B.GH),p=t.p,o=A.b([A.j0(r,!1,s.e,B.V5,!1,r,r,r,1,!1,r,r,r,r,r,!1,r,r,B.K,r,new A.aJt()),B.P,A.j0(r,!1,s.f,B.V9,!1,r,r,r,1,!1,r,r,r,r,r,!1,r,r,B.K,r,new A.aJu()),B.P,A.j0(r,!1,s.r,B.V_,!1,r,r,r,1,!1,r,r,r,r,s.gaya(),!0,r,r,B.K,r,r),B.P,A.T1(B.Vm,s.y,!1,B.Zh,new A.aJv(s),t.N),B.P,A.bd(A.b([A.bO(A.j0(r,!1,s.w,B.Vb,!1,r,r,B.bq,1,!1,r,r,r,r,r,!1,r,r,B.K,r,new A.aJw()),1),B.c8,A.bO(A.j0(r,!1,s.x,B.V0,!1,r,r,B.bq,1,!1,r,r,r,r,r,!1,r,r,B.K,r,new A.aJx()),1)],p),B.k,B.h,B.o,0,r),B.bZ],p),n=s.Q
 if(n!=null)B.b.L(o,A.b([A.H(n,r,r,r,r,A.da(r,r,A.v(a).ax.fy,r,r,r,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r),B.P],p))
 p=s.z
 n=p?r:s.gau8()
@@ -53148,7 +53148,10 @@ A.aJw.prototype={
 $1(a){return A.ew(a==null?"":a,null)==null?"Number":null},
 $S:29}
 A.aJx.prototype={
-$1(a){return A.ew(a==null?"":a,null)==null?"Number":null},
+$1(a){var s=A.ew(a==null?"":a,null)
+if(s==null)return"Number"
+if(s<15||s>600)return"15\u2013600"
+return null},
 $S:29}
 A.yx.prototype={
 EV(a){return this.ax5(a)},
@@ -54795,7 +54798,7 @@ if(r==null)r=0
 q=a.ghs()>0&&a4>0?B.d.i5(a4/a.ghs()):0
 p=A.H("Layout for "+a.a.c.b,a0,a0,a0,a0,a0,a0,a0,a0)
 o=t.p
-s=A.bd(A.b([A.bO(A.dY(a0,B.aj,!0,a0,!0,B.v,a0,A.e6(),a3,a0,a0,a0,a0,a0,2,B.Vo,B.B,!0,a0,!0,a0,!1,a0,B.al,a0,a0,a0,a0,B.bq,a0,a0,a0,1,a0,a0,!1,"\u2022",a0,new A.aCn(a),a0,a0,a0,!1,a0,a0,!1,a0,!0,a0,B.as,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,B.K,a0,B.aB,a0,a0,a0,a0),1),B.c8,A.bO(A.dY(a0,B.aj,!1,a0,!0,B.v,a0,A.e6(),s,a0,a0,a0,a0,a0,2,B.V7,B.B,!0,a0,!0,a0,!1,a0,B.al,a0,a0,a0,a0,B.bq,a0,a0,a0,1,a0,a0,!1,"\u2022",a0,new A.aCo(a),a0,a0,a0,!1,a0,a0,!1,a0,!0,a0,B.as,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,B.K,a0,B.aB,a0,a0,a0,a0),1)],o),B.k,B.h,B.o,0,a0)
+s=A.bd(A.b([A.bO(A.dY(a0,B.aj,!0,a0,!0,B.v,a0,A.e6(),a3,a0,a0,a0,a0,a0,2,B.Vo,B.B,!0,a0,!0,a0,!1,a0,B.al,a0,a0,a0,a0,B.bq,a0,a0,a0,1,a0,a0,!1,"\u2022",a0,new A.aCn(a),a0,a0,a0,!1,a0,a0,!1,a0,!0,a0,B.as,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,B.K,a0,B.aB,a0,a0,a0,a0),1),B.c8,A.bO(A.dY(a0,B.aj,!1,a0,!0,B.v,a0,A.e6(),s,a0,a0,a0,a0,a0,2,B.V8,B.B,!0,a0,!0,a0,!1,a0,B.al,a0,a0,a0,a0,B.bq,a0,a0,a0,1,a0,a0,!1,"\u2022",a0,new A.aCo(a),a0,a0,a0,!1,a0,a0,!1,a0,!0,a0,B.as,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,B.K,a0,B.aB,a0,a0,a0,a0),1)],o),B.k,B.h,B.o,0,a0)
 a3=A.cV(a0,a0,a0,B.uy,a0,a0,a.ghs()<=1?a0:new A.aCp(a),a0,a0,a0,a0,a0)
 n=a1.ok
 m=n.w
@@ -54931,7 +54934,7 @@ q=A.H("Hall rows for "+i.a.c.b,h,h,h,h,h,h,h,h)
 p=g.ok
 o=A.H("Row 1 backs to the wall. Pairs of rows share a serving aisle; between one pair and the next, rows sit back-to-back.",h,h,h,h,p.Q,h,h,h)
 n=t.p
-s=A.bd(A.b([A.bO(A.dY(h,B.aj,!0,h,!0,B.v,h,A.e6(),e,h,h,h,h,h,2,B.V9,B.B,!0,h,!0,h,!1,h,B.al,h,h,h,h,B.bq,h,h,h,1,h,h,!1,"\u2022",h,new A.aCc(i),h,h,h,!1,h,h,!1,h,!0,h,B.as,h,h,h,h,h,h,h,h,h,h,h,h,!0,B.K,h,B.aB,h,h,h,h),1),B.c8,A.bO(A.dY(h,B.aj,!1,h,!0,B.v,h,A.e6(),s,h,h,h,h,h,2,B.V2,B.B,!0,h,!0,h,!1,h,B.al,h,h,h,h,B.bq,h,h,h,1,h,h,!1,"\u2022",h,new A.aCd(i),h,h,h,!1,h,h,!1,h,!0,h,B.as,h,h,h,h,h,h,h,h,h,h,h,h,!0,B.K,h,B.aB,h,h,h,h),1)],n),B.k,B.h,B.o,0,h)
+s=A.bd(A.b([A.bO(A.dY(h,B.aj,!0,h,!0,B.v,h,A.e6(),e,h,h,h,h,h,2,B.Va,B.B,!0,h,!0,h,!1,h,B.al,h,h,h,h,B.bq,h,h,h,1,h,h,!1,"\u2022",h,new A.aCc(i),h,h,h,!1,h,h,!1,h,!0,h,B.as,h,h,h,h,h,h,h,h,h,h,h,h,!0,B.K,h,B.aB,h,h,h,h),1),B.c8,A.bO(A.dY(h,B.aj,!1,h,!0,B.v,h,A.e6(),s,h,h,h,h,h,2,B.V3,B.B,!0,h,!0,h,!1,h,B.al,h,h,h,h,B.bq,h,h,h,1,h,h,!1,"\u2022",h,new A.aCd(i),h,h,h,!1,h,h,!1,h,!0,h,B.as,h,h,h,h,h,h,h,h,h,h,h,h,!0,B.K,h,B.aB,h,h,h,h),1)],n),B.k,B.h,B.o,0,h)
 e=g.ax
 m=e.RG
 if(m==null)m=e.k2
@@ -55856,7 +55859,7 @@ g=h.b
 r=A.b([],t.FG)
 for(q=j.r,p=q.length,o=t.b7,n=0;n<q.length;q.length===p||(0,A.D)(q),++n){m=q[n]
 r.push(new A.f4(m.a,A.H(m.b,i,i,i,i,i,i,i,i),B.bt,i,o))}q=t.N
-r=A.T1(B.Vc,g,!1,r,new A.aOT(h,b),q)
+r=A.T1(B.Vd,g,!1,r,new A.aOT(h,b),q)
 q=A.A5(new A.aOU(h,b),B.a_a,A.ck([h.a],q),!1,q)
 g=A.H("Allergens",i,i,i,i,A.v(a).ok.as,i,i,i)
 p=e.a
@@ -57496,7 +57499,7 @@ A.aTB.prototype={
 $1(a){return new A.iY(new A.aTA(this.a,this.b),null)},
 $S:57}
 A.aTA.prototype={
-$2(a,b){var s=null,r=t.p,q=A.h4(A.aB(A.b([A.bd(A.b([B.ek,B.dq,A.bO(A.H("Reminders are sent on WhatsApp.",s,s,s,s,A.v(a).ok.Q,s,s,s),1)],r),B.k,B.h,B.o,0,s),B.P,A.dY(s,B.aj,!1,s,!0,B.v,s,A.e6(),this.a,s,s,s,s,s,2,B.Vd,B.B,!0,s,!0,s,!1,s,B.al,s,s,s,s,B.bq,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.as,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.K,s,B.aB,s,s,s,s),B.P,A.dY(s,B.aj,!1,s,!0,B.v,s,A.e6(),this.b,s,s,s,s,s,2,B.Vi,B.B,!0,s,!0,s,!1,s,B.al,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.as,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.K,s,B.aB,s,s,s,s),B.a5,A.H("Leave the template blank to send plain text. Carriers refuse plain text for WhatsApp, and for SMS to Indian numbers \u2014 both need a template registered with the provider first.",s,s,s,s,A.v(a).ok.Q,s,s,s)],r),B.S,B.h,B.t,0,B.l),s,B.B,s,s,s,B.Y)
+$2(a,b){var s=null,r=t.p,q=A.h4(A.aB(A.b([A.bd(A.b([B.ek,B.dq,A.bO(A.H("Reminders are sent on WhatsApp.",s,s,s,s,A.v(a).ok.Q,s,s,s),1)],r),B.k,B.h,B.o,0,s),B.P,A.dY(s,B.aj,!1,s,!0,B.v,s,A.e6(),this.a,s,s,s,s,s,2,B.Ve,B.B,!0,s,!0,s,!1,s,B.al,s,s,s,s,B.bq,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.as,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.K,s,B.aB,s,s,s,s),B.P,A.dY(s,B.aj,!1,s,!0,B.v,s,A.e6(),this.b,s,s,s,s,s,2,B.Vi,B.B,!0,s,!0,s,!1,s,B.al,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.as,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.K,s,B.aB,s,s,s,s),B.a5,A.H("Leave the template blank to send plain text. Carriers refuse plain text for WhatsApp, and for SMS to Indian numbers \u2014 both need a template registered with the provider first.",s,s,s,s,A.v(a).ok.Q,s,s,s)],r),B.S,B.h,B.t,0,B.l),s,B.B,s,s,s,B.Y)
 return A.e8(A.b([A.c_(B.b3,s,s,new A.aTy(a),s,s),A.cl(B.eC,new A.aTz(a),s)],r),q,s,B.ag5)},
 $S:51}
 A.aTy.prototype={
@@ -58103,7 +58106,7 @@ $1(a){var s=this
 return new A.iY(new A.aUH(s.a,s.b,s.c,s.d),null)},
 $S:57}
 A.aUH.prototype={
-$2(a,b){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.b,h=A.H("Assign "+i.x.a+" seat(s)",j,j,j,j,j,j,j,j),g=t.p,f=A.b([A.dY(j,B.aj,!0,j,!0,B.v,j,A.e6(),k.c,j,j,j,j,j,2,B.V3,B.B,!0,j,!0,j,!1,j,B.al,j,j,j,j,j,j,j,j,1,j,j,!1,"\u2022",j,j,j,j,j,!1,j,j,!1,j,!0,j,B.as,j,j,j,j,j,j,j,j,j,j,j,j,!0,B.K,j,B.aB,j,j,j,j),B.P,A.dY(j,B.aj,!1,j,!0,B.v,j,A.e6(),k.d,j,j,j,j,j,2,B.V6,B.B,!0,j,!0,j,!1,j,B.al,j,j,j,j,B.cb,j,j,j,1,j,j,!1,"\u2022",j,j,j,j,j,!1,j,j,!1,j,!0,j,B.as,j,j,j,j,j,j,j,j,j,j,j,j,!0,B.K,j,B.aB,j,j,j,j)],g)
+$2(a,b){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.b,h=A.H("Assign "+i.x.a+" seat(s)",j,j,j,j,j,j,j,j),g=t.p,f=A.b([A.dY(j,B.aj,!0,j,!0,B.v,j,A.e6(),k.c,j,j,j,j,j,2,B.V4,B.B,!0,j,!0,j,!1,j,B.al,j,j,j,j,j,j,j,j,1,j,j,!1,"\u2022",j,j,j,j,j,!1,j,j,!1,j,!0,j,B.as,j,j,j,j,j,j,j,j,j,j,j,j,!0,B.K,j,B.aB,j,j,j,j),B.P,A.dY(j,B.aj,!1,j,!0,B.v,j,A.e6(),k.d,j,j,j,j,j,2,B.V7,B.B,!0,j,!0,j,!1,j,B.al,j,j,j,j,B.cb,j,j,j,1,j,j,!1,"\u2022",j,j,j,j,j,!1,j,j,!1,j,!0,j,B.as,j,j,j,j,j,j,j,j,j,j,j,j,!0,B.K,j,B.aB,j,j,j,j)],g)
 if(i.e.length!==0){s=k.a
 r=s.a
 q=A.b([B.R_],t.oD)
@@ -58900,7 +58903,7 @@ if(k.length===0)return B.Lu
 k=m.e
 s=A.b([],t.FG)
 for(r=m.d,q=r.length,p=t.b7,o=0;o<r.length;r.length===q||(0,A.D)(r),++o){n=r[o]
-s.push(new A.f4(A.ab(n.h(0,"id")),A.H(A.bcX(n),l,B.aC,l,l,l,l,l,l),B.bt,l,p))}k=A.T1(B.Vb,k,!0,s,new A.aFb(m),t.N)
+s.push(new A.f4(A.ab(n.h(0,"id")),A.H(A.bcX(n),l,B.aC,l,l,l,l,l,l),B.bt,l,p))}k=A.T1(B.Vc,k,!0,s,new A.aFb(m),t.N)
 s=m.a
 s.toString
 r=m.e
@@ -59298,7 +59301,7 @@ break
 case 6:case 1:return A.o(q,r)
 case 2:return A.n(o.at(-1),r)}})
 return A.p($async$Fn,r)},
-F(a){var s,r,q=this,p=null,o=t.p,n=A.b([B.agf,B.P,A.dY(p,B.aj,!0,p,!0,B.v,p,A.e6(),q.d,p,p,p,p,p,2,B.k1,B.B,!0,p,!0,p,!1,p,B.al,p,p,p,p,B.fQ,p,p,p,1,p,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.as,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.K,p,B.aB,p,p,p,p),B.P,A.dY(p,B.v7,!1,p,!0,B.v,p,A.e6(),q.e,p,p,p,p,p,2,B.V0,B.B,!0,p,!0,p,!1,p,B.al,p,p,p,p,p,p,p,p,1,p,p,!0,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.as,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.K,p,B.aB,p,p,p,p)],o),m=q.r
+F(a){var s,r,q=this,p=null,o=t.p,n=A.b([B.agf,B.P,A.dY(p,B.aj,!0,p,!0,B.v,p,A.e6(),q.d,p,p,p,p,p,2,B.k1,B.B,!0,p,!0,p,!1,p,B.al,p,p,p,p,B.fQ,p,p,p,1,p,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.as,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.K,p,B.aB,p,p,p,p),B.P,A.dY(p,B.v7,!1,p,!0,B.v,p,A.e6(),q.e,p,p,p,p,p,2,B.V1,B.B,!0,p,!0,p,!1,p,B.al,p,p,p,p,p,p,p,p,1,p,p,!0,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.as,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.K,p,B.aB,p,p,p,p)],o),m=q.r
 if(m!=null)B.b.L(n,A.b([B.P,A.H(m,p,p,p,p,A.da(p,p,A.v(a).ax.fy,p,p,p,p,p,p,p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],o))
 n=A.aB(n,B.S,B.h,B.t,0,B.l)
 m=q.f
@@ -126660,24 +126663,24 @@ B.UX=new A.yF(null,null,null,null,null,null,null,null,null,B.nM,B.me,!1,null,!1,
 B.UY=new A.cK(null,null,null,"Phone number",null,null,null,null,null,null,"+91 98450 12345",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.UZ=new A.cK(null,null,null,"Password",null,null,null,u.p,null,2,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.V_=new A.cK(null,null,null,"Date",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.uv,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V0=new A.cK(null,null,null,"Choose a password",null,null,null,u.p,null,2,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V1=new A.cK(null,null,null,"Name (optional)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V2=new A.cK(null,null,null,"Seats per row",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V3=new A.cK(null,null,null,"Guest name",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V4=new A.cK(null,null,null,"Event name",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V5=new A.cK(null,null,null,"Message (optional)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V6=new A.cK(null,null,null,"Phone (optional)",null,null,null,null,null,null,"Leave blank if unknown",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V7=new A.cK(null,null,null,"Seats per table",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V0=new A.cK(null,null,null,"Seat offer window (sec)",null,null,null,"15\u2013600",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V1=new A.cK(null,null,null,"Choose a password",null,null,null,u.p,null,2,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V2=new A.cK(null,null,null,"Name (optional)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V3=new A.cK(null,null,null,"Seats per row",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V4=new A.cK(null,null,null,"Guest name",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V5=new A.cK(null,null,null,"Event name",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V6=new A.cK(null,null,null,"Message (optional)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V7=new A.cK(null,null,null,"Phone (optional)",null,null,null,null,null,null,"Leave blank if unknown",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V8=new A.cK(null,null,null,"Seats per table",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.uA=new A.cK(null,null,null,"Name",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.aly=new A.cK(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.uB=new A.cK(null,null,null,"Business name",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V8=new A.cK(null,null,null,"Venue name",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.V9=new A.cK(null,null,null,"Number of rows",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Va=new A.cK(null,null,null,"No-show timeout (min)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Vb=new A.cK(null,null,null,"Event",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Vc=new A.cK(null,null,null,"Section",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Vd=new A.cK(null,null,null,"Send this many minutes before the round",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Ve=new A.cK(null,null,null,"Accept/reject window (min)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.V9=new A.cK(null,null,null,"Venue name",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Va=new A.cK(null,null,null,"Number of rows",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Vb=new A.cK(null,null,null,"No-show timeout (min)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Vc=new A.cK(null,null,null,"Event",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Vd=new A.cK(null,null,null,"Section",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Ve=new A.cK(null,null,null,"Send this many minutes before the round",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.Vf=new A.cK(null,null,null,"Password",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.Vg=new A.cK(null,null,null,"Seats at this table",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.k1=new A.cK(null,null,null,"Email",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
